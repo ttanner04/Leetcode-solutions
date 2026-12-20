@@ -1,0 +1,15 @@
+# LeetCode Practice
+
+My solutions while preparing for software / AI engineering interviews.
+
+## Progress
+
+| # | Problem | Difficulty | Key idea | Time | Space |
+|---|---------|------------|----------|------|-------|
+| 217 | Contains Duplicate | Easy | Set to track seen numbers | O(n) | O(n) |
+| 242 | Valid Anagram | Easy | Count letters in two dicts, compare | O(n) | O(1) |
+
+## How I practice
+1. Try each problem solo for 20–30 minutes before asking for hints
+2. Write the brute force first, then optimize
+3. Redo problems from memory a few days later
